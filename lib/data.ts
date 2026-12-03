@@ -170,12 +170,13 @@ Rules:
 - Do NOT use the words "tropical" or "western".
 - Output EXACTLY as raw JSON without any markdown formatting, matching this schema:
 {
-  "today_energy": "150-240 chars",
-  "love": "140-230 chars",
-  "career": "140-230 chars",
-  "health": "130-210 chars",
+  "today_energy": "400-600 chars",
+  "love": "200-400 chars",
+  "career": "200-400 chars",
+  "health": "200-400 chars",
   "lucky_number": "a single number between 1 and 99",
-  "score": 78
+  "score": "a single number between 1 and 100, Rate the day's energy on a scale of 100, and never use scores of 7 or multiples of 100.
+"
 }`;
 
   return await fetchFromClaude(prompt, 1000);
@@ -203,13 +204,14 @@ Rules:
 - Make it scannable and practical with specific timing across the week (e.g., "Early week...", "Midweek...", "By the weekend...") and mention a Best Day or Watch-Out Day inside "overview".
 - Tone: modern, sharp, warm, Gen Z friendly, natural English. Avoid repetitive astrology clichés like "embrace the chaos", "cosmic dance", "universe is nudging you", or "trust the journey".
 - Do NOT use the words "tropical" or "western".
+- Do NOT use the same lucky number-s "7" or "17".
 - Output EXACTLY as raw JSON without any markdown formatting, matching this schema:
 {
-  "overview": "300-420 chars",
-  "love": "280-390 chars",
+  "overview": "600-800 chars",
+  "love": "400-500 chars",
   "career": "280-390 chars",
   "health": "240-350 chars",
-  "lucky_numbers": "three numbers separated by commas",
+  "lucky_numbers": "three numbers separated by commas (no 7)",
   "score": 82
 }`;
 
